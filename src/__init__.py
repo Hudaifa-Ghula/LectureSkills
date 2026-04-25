@@ -1,0 +1,1 @@
+"""LecturerSkill application package."""

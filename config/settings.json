@@ -1,0 +1,13 @@
+{
+  "default_provider": "openrouter",
+  "default_model_gemini": "gemini-2.0-flash",
+  "default_model_groq": "llama-3.3-70b-versatile",
+  "default_model_openrouter": "nvidia/nemotron-3-super-120b-a12b:free",
+  "projects_root": "projects",
+  "last_open_project_id": null,
+  "gemini_api_key": "",
+  "groq_api_key": "",
+  "openrouter_api_key": "",
+  "university_name": "",
+  "university_logo_path": ""
+}
